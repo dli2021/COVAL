@@ -1,0 +1,41 @@
+id,family,configuration,script,result_file
+1,specification,default (click; coalition-mean prior; separable map; beta=0.02; M=8),lean_audit.py main + shapley_direct.py,results/leanaudit_main.json
+2,specification,beta=0.01 (concentrated serving),lean_audit.py b001 + shapley_direct.py _b001,results/leanaudit_b001.json
+3,specification,beta=0.05 (dispersed serving),lean_audit.py b005 + shapley_direct.py _b005,results/leanaudit_b005.json
+4,specification,conservative (global-mean) prior,lean_audit.py gmean + shapley_direct.py _gmean,results/leanaudit_gmean.json
+5,specification,long-view reward,lean_audit.py lview + shapley_direct.py _lview,results/leanaudit_lview.json
+6,specification,impression-unit contract,lean_audit.py imp --imp,results/leanaudit_imp.json
+7,specification,pooled training map,lean_pooled.py pooled,results/leanaudit_pooled.json
+8,specification,pooled training map; conservative prior,lean_pooled.py pooled_gmean,results/leanaudit_pooled_gmean.json
+9,specification,quality grouping (responsiveness check),GROUPS_CSV=author_groups_quality.csv lean_audit.py quality,results/leanaudit_quality.json
+10,specification,placebo grouping (shipped permutation),GROUPS_CSV=author_groups_placebo.csv lean_audit.py placebo,results/leanaudit_placebo.json
+11,granularity,M=4 exposure groups,granularity.py 4,results/granularity.json
+12,granularity,M=6 exposure groups,granularity.py 6,results/granularity.json
+13,granularity,M=12 exposure groups,granularity.py 12,results/granularity.json
+14,granularity,M=16 exposure groups,granularity.py 16,results/granularity.json
+15,traffic,15% of users (all their impressions),lean_extra.py frontier,results/lean_frontier.csv
+16,traffic,30% of users,lean_extra.py frontier,results/lean_frontier.csv
+17,traffic,50% of users,lean_extra.py frontier,results/lean_frontier.csv
+18,traffic,all users; at most 3 impressions each,lean_extra.py frontier,results/lean_frontier.csv
+19,traffic,all users; at most 10 impressions each,lean_extra.py frontier,results/lean_frontier.csv
+20,traffic,all users; at most 30 impressions each,lean_extra.py frontier,results/lean_frontier.csv
+21,placebo,permutation seed 1001,placebo_seeds.py,results/leanaudit_placebo_s1.json
+22,placebo,permutation seed 1002,placebo_seeds.py,results/leanaudit_placebo_s2.json
+23,placebo,permutation seed 1003,placebo_seeds.py,results/leanaudit_placebo_s3.json
+24,placebo,permutation seed 1004,placebo_seeds.py,results/leanaudit_placebo_s4.json
+25,placebo,permutation seed 1005,placebo_seeds.py,results/leanaudit_placebo_s5.json
+26,placebo,permutation seed 1006,placebo_seeds.py,results/leanaudit_placebo_s6.json
+27,placebo,permutation seed 1007,placebo_seeds.py,results/leanaudit_placebo_s7.json
+28,placebo,permutation seed 1008,placebo_seeds.py,results/leanaudit_placebo_s8.json
+29,placebo,permutation seed 1009,placebo_seeds.py,results/leanaudit_placebo_s9.json
+30,placebo,permutation seed 1010,placebo_seeds.py,results/leanaudit_placebo_s10.json
+31,placebo,permutation seed 1011,placebo_seeds.py,results/leanaudit_placebo_s11.json
+32,placebo,permutation seed 1012,placebo_seeds.py,results/leanaudit_placebo_s12.json
+33,placebo,permutation seed 1013,placebo_seeds.py,results/leanaudit_placebo_s13.json
+34,placebo,permutation seed 1014,placebo_seeds.py,results/leanaudit_placebo_s14.json
+35,placebo,permutation seed 1015,placebo_seeds.py,results/leanaudit_placebo_s15.json
+36,placebo,permutation seed 1016,placebo_seeds.py,results/leanaudit_placebo_s16.json
+37,placebo,permutation seed 1017,placebo_seeds.py,results/leanaudit_placebo_s17.json
+38,placebo,permutation seed 1018,placebo_seeds.py,results/leanaudit_placebo_s18.json
+39,placebo,permutation seed 1019,placebo_seeds.py,results/leanaudit_placebo_s19.json
+40,placebo,permutation seed 1020,placebo_seeds.py,results/leanaudit_placebo_s20.json

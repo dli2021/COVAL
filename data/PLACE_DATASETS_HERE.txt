@@ -1,0 +1,1 @@
+Download KuaiRand-Pure and the Open Bandit Dataset into this folder as described in README.md section 2.

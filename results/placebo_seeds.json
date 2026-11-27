@@ -1,0 +1,11 @@
+{
+ "n": 20,
+ "blocked_min": 1,
+ "blocked_median": 3.0,
+ "blocked_max": 5,
+ "mono_max": 0,
+ "paired_blocked_min": 3,
+ "paired_blocked_median": 5.0,
+ "paired_blocked_max": 8,
+ "runs_with_mono_failure": 0
+}

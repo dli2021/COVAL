@@ -1,0 +1,10 @@
+tag,label,L,blocked,stable,theory_blocked,theory_stable,blocked_unpaired,mono,paid,phi,upper,overpaid
+main,Default,16.884,99,80,112,111,86,67,66.2,19.0,60.6,True
+b001,"$\beta{=}0.01$, concentrated",16.884,121,27,124,101,111,168,66.2,21.8,65.0,True
+b005,"$\beta{=}0.05$, dispersed",16.884,64,109,2,63,64,0,66.2,15.7,57.1,True
+pooled,Pooled training map,16.884,99,83,116,116,86,142,66.2,19.5,60.9,True
+gmean,Conservative prior,16.884,0,24,0,54,0,0,66.2,45.2,93.8,False
+pooled_gmean,"Pooled, conservative prior",16.884,0,30,1,105,0,1,66.2,44.8,92.9,False
+lview,Long-view reward,16.884,0,0,0,6,0,0,67.6,23.9,107.7,False
+quality,Quality grouping (positive),16.884,59,0,121,44,45,166,37.4,33.6,66.6,False
+placebo,Placebo grouping (negative),16.884,4,0,0,0,2,0,12.8,12.2,55.9,False

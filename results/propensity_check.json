@@ -1,0 +1,8 @@
+{
+ "max_share_diff_heavy_vs_light_users": 0.0017,
+ "max_rel_diff_vs_pool_composition_pct": 4.64,
+ "W_from_design": 9.08,
+ "W_from_empirical": 8.93,
+ "n_random_rows": 1186059,
+ "distinct_videos_random_slice": 7583
+}
